@@ -1,88 +1,57 @@
-<h1 align="center">Hi 👋, I'm Sahil Shaikh</h1>
+# Hi 👋, I'm Sahil Shaikh
 
-<h3 align="center">
-Python | Backend Development | DSA
-</h3>
+### Embedded Software Engineer | Embedded C • Linux • RTOS • Microcontrollers
 
-<p align="center">
-Electronics & Telecommunication Engineer transitioning into Software Development.
-</p>
+E&TC Engineer with industrial automation experience (Ambuja Cements, Adani Group), now building a career in embedded and systems software through Emertxe's Certified Embedded Professional (ECEP) program.
 
----
-
-## 🚀 About Me
-
-- 🎓 BE in Electronics & Telecommunication Engineering  
-- 💼 Graduate Engineer with industrial automation experience  
-- 💻 Currently learning Backend Development using FastAPI  
-- 🧠 Practicing Data Structures & Algorithms  
-- ⚡ Interested in APIs, databases, and problem solving  
+📍 India · 🟢 Open to Embedded / Firmware / Systems Software Engineer roles
 
 ---
 
 ## 🛠 Tech Stack
 
-### Languages
-- Python
-- C
-- SQL
-  
-
-### Backend
-- FastAPI (Learning)
-
-### Database
-- PostgreSQL (Learning)
-
-### Tools
-- Git
-- GitHub
+**Embedded & Systems:** Embedded C, C++, Linux, ARM Cortex-M, Bare-metal, UART / I2C / SPI, Modbus, GDB, Makefile
+**Languages:** C, C++, Python
+**Hardware:** PLC / SCADA / DCS
+**Tools:** Git, GitHub, Linux CLI
+**Also built:** Python backend (FastAPI, SQL, REST APIs)
 
 ---
 
-## 📌 Projects
+## 📌 Featured Projects
 
-### 🌱 Smart Fertigation System
-Crop-specific fertilizer automation system using sensors and IoT concepts.
+### 🔐 LSB Image Steganography (C)
+Hides a secret file inside a BMP image using least-significant-bit encoding and recovers it without visible change. Covers bitwise operations, binary file I/O, and CLI arguments.
+[Repo](#) <!-- add link -->
 
-### 🏠 GSM Based Home Automation
-Home automation system using GSM communication for remote device control.
+### 🎵 MP3 Tag Reader (C)
+Parses ID3 tags directly from MP3 binary data and displays or edits metadata. Covers binary parsing, endianness, and structured data handling.
+[Repo](#) <!-- add link -->
 
----
+### 📒 Address Book (C)
+Menu-driven contact manager with add, search, edit, delete, and file persistence. Covers structures, modular code, and input validation.
+[Repo](#) <!-- add link -->
 
-## 🧠 DSA Journey
+### 🌱 Automated Fertigation System (Embedded / IoT)
+Sensor-based system that automates fertilizer dosing from real-time soil monitoring. MCU: `[add]` · Sensors: `[add]` · Protocols: `[add]`
+[Repo](#) <!-- add link -->
 
-- Solved 150+ DSA problems  
-- Practicing:
-  - Arrays
-  - Strings
-  - HashMap
-  - Sliding Window
-  - Two Pointers
-  - Trees
-  - Graphs
-  - BFS / DFS
-
----
-
-## 📚 Currently Learning
-
-- FastAPI
-- PostgreSQL
-- Backend Development
-- System Design Basics
-- AWS Fundamentals
+### 🏠 GSM-Based Home Automation
+Remote control of home devices over GSM communication.
+[Repo](#) <!-- add link -->
 
 ---
 
-## 🌐 Connect With Me
+## 🎓 Learning & Training
 
-- 💼 LinkedIn: www.linkedin.com/in/sahil-h-shaikh
-- 💻 LeetCode: leetcode.com/u/sahilhamid
-- 📧 Email: ssahil9635@gmail.com
+- Emertxe Certified Embedded Professional (ECEP): Embedded C, Linux internals, device drivers, RTOS
+- 🏆 Emertxe "Awesome Job" Student Spot Award (Oct 2026)
+- Problem solving: 250+ LeetCode, 200+ HackerRank
 
 ---
 
-<p align="center">
-⭐ Consistently learning and building towards Software Engineering roles.
-</p>
+## 🤝 Connect
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/sahil-h-shaikh)
+- 💻 [LeetCode](https://leetcode.com/u/sahilhamid)
+- 📧 ssahil9635@gmail.com
