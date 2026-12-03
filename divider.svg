@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 30" width="1000" height="30" role="presentation">
+  <defs><linearGradient id="l" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="940" y2="0"><stop offset="0" stop-color="#3fb9a5" stop-opacity="0"/><stop offset="0.5" stop-color="#58a6ff"/><stop offset="1" stop-color="#3fb9a5" stop-opacity="0"/></linearGradient></defs>
+  <path id="p" d="M 60 15 H 940" stroke="url(#l)" stroke-width="2" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" from="1" to="0" dur="1.6s" begin="0s" fill="freeze"/></path>
+  <circle r="3.5" fill="#3fb9a5" opacity="0"><animateMotion dur="5s" begin="1.6s" repeatCount="indefinite" path="M 120 15 H 880"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="5s" begin="1.6s" repeatCount="indefinite"/></circle>
+  <rect x="495" y="10" width="10" height="10" rx="2" fill="none" stroke="#3fb9a5" stroke-width="2" transform="rotate(45 500 15)"><animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/></rect>
+</svg>
