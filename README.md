@@ -33,7 +33,7 @@ Menu-driven contact manager with add, search, edit, delete, and file persistence
 [Repo](#) <!-- add link -->
 
 ### 🌱 Automated Fertigation System (Embedded / IoT)
-Sensor-based system that automates fertilizer dosing from real-time soil monitoring. MCU: `[add]` · Sensors: `[add]` · Protocols: `[add]`
+Sensor-based system that automates fertilizer dosing from real-time soil monitoring. MCU: ESP32 · Sensors: NPK · Protocols: MODBUS
 [Repo](#) <!-- add link -->
 
 ### 🏠 GSM-Based Home Automation
