@@ -1,57 +1,74 @@
-# Hi 👋, I'm Sahil Shaikh
+<p align="center">
+  <img src="assets/banner.svg" alt="Sahil Shaikh, Embedded Software and Systems Engineer" width="100%">
+</p>
 
-### Embedded Software Engineer | Embedded C • Linux • RTOS • Microcontrollers
+<p align="center">
+  <b><a href="https://www.linkedin.com/in/sahil-h-shaikh">LinkedIn</a></b> &nbsp;•&nbsp;
+  <b><a href="https://sahilhamids-portfolio.vercel.app">Portfolio</a></b> &nbsp;•&nbsp;
+  <b><a href="https://leetcode.com/u/sahilhamid">LeetCode</a></b> &nbsp;•&nbsp;
+  <b><a href="mailto:ssahil9635@gmail.com">Email</a></b>
+</p>
 
-E&TC Engineer with industrial automation experience (Ambuja Cements, Adani Group), now building a career in embedded and systems software through Emertxe's Certified Embedded Professional (ECEP) program.
+<img src="assets/divider.svg" alt="" width="100%">
 
-📍 India · 🟢 Open to Embedded / Firmware / Systems Software Engineer roles
+### About
 
----
+Electronics and Telecommunication engineer with a year of industrial automation experience (PLC, DCS, Modbus), now training in embedded software through Emertxe's Certified Embedded Professional (ECEP) program. Recipient of the Emertxe "Awesome Job" Student Spot Award (Oct 2026).
 
-## 🛠 Tech Stack
+<p align="center">
+  <img src="assets/terminal.svg" alt="Terminal output of whoami.c: Sahil Shaikh, currently training in Embedded C, Linux and RTOS, looking for Embedded, Firmware and Systems Software Engineer roles" width="100%">
+</p>
 
-**Embedded & Systems:** Embedded C, C++, Linux, ARM Cortex-M, Bare-metal, UART / I2C / SPI, Modbus, GDB, Makefile
-**Languages:** C, C++, Python
-**Hardware:** PLC / SCADA / DCS
-**Tools:** Git, GitHub, Linux CLI
-**Also built:** Python backend (FastAPI, SQL, REST APIs)
+<details>
+<summary>View the source of <code>whoami.c</code></summary>
 
----
+```c
+/* whoami.c */
+#include <stdio.h>
 
-## 📌 Featured Projects
+typedef struct {
+    const char *name;
+    const char *background[2];
+    const char *now;
+    const char *target;
+} Engineer;
 
-### 🔐 LSB Image Steganography (C)
-Hides a secret file inside a BMP image using least-significant-bit encoding and recovers it without visible change. Covers bitwise operations, binary file I/O, and CLI arguments.
-[Repo](#) <!-- add link -->
+int main(void)
+{
+    Engineer me = {
+        .name       = "Sahil Shaikh",
+        .background = { "E&TC Engineering", "Industrial Automation (Ambuja Cements)" },
+        .now        = "Emertxe ECEP: Embedded C, Linux, RTOS",
+        .target     = "Embedded / Firmware / Systems Software Engineer",
+    };
 
-### 🎵 MP3 Tag Reader (C)
-Parses ID3 tags directly from MP3 binary data and displays or edits metadata. Covers binary parsing, endianness, and structured data handling.
-[Repo](#) <!-- add link -->
+    printf("Hello, I'm %s\n", me.name);
+    printf("Currently   : %s\n", me.now);
+    printf("Looking for : %s\n", me.target);
+    return 0;
+}
+```
 
-### 📒 Address Book (C)
-Menu-driven contact manager with add, search, edit, delete, and file persistence. Covers structures, modular code, and input validation.
-[Repo](#) <!-- add link -->
+</details>
 
-### 🌱 Automated Fertigation System (Embedded / IoT)
-Sensor-based system that automates fertilizer dosing from real-time soil monitoring. MCU: ESP32 · Sensors: NPK · Protocols: MODBUS
-[Repo](#) <!-- add link -->
+<img src="assets/divider.svg" alt="" width="100%">
 
-### 🏠 GSM-Based Home Automation
-Remote control of home devices over GSM communication.
-[Repo](#) <!-- add link -->
+### Skills
 
----
+<p align="center">
+  <img src="assets/skills.svg" alt="Skills: Embedded C, C++, Linux, ARM Cortex-M, Bare-metal, UART, I2C, SPI, Modbus, GDB, Makefile, Git, PLC, SCADA, ABB 800xA DCS, Python, FastAPI, SQL, REST APIs" width="100%">
+</p>
 
-## 🎓 Learning & Training
+<img src="assets/divider.svg" alt="" width="100%">
 
-- Emertxe Certified Embedded Professional (ECEP): Embedded C, Linux internals, device drivers, RTOS
-- 🏆 Emertxe "Awesome Job" Student Spot Award (Oct 2026)
-- Problem solving: 250+ LeetCode, 200+ HackerRank
+### Projects
 
----
+<p align="center">
+  <img src="assets/projects.svg" alt="Projects: LSB Image Steganography, MP3 Tag Reader, Address Book, Automated Fertigation System, GSM Home Automation, Career Intelligence Platform" width="100%">
+</p>
 
-## 🤝 Connect
+<p align="center"><sub>Source code for each project is in my <a href="https://github.com/Sahilhamids?tab=repositories">repositories</a>.</sub></p>
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/sahil-h-shaikh)
-- 💻 [LeetCode](https://leetcode.com/u/sahilhamid)
-- 📧 ssahil9635@gmail.com
+<p align="center">
+  <img src="assets/footer.svg" alt="Open to Embedded, Firmware and Systems Software Engineer roles" width="100%">
+</p>
