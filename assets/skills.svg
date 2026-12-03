@@ -1,5 +1,85 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 364" width="1000" height="364" role="img" aria-label="Skills">
   <title>Skills</title>
-  <text x="40" y="80" font-family="sans-serif" font-size="32" fill="#c9d1d9">Skills</text>
-  <text x="40" y="130" font-family="sans-serif" font-size="18" fill="#8b949e">See the README for skills.</text>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1220"/><stop offset="1" stop-color="#0e2230"/></linearGradient></defs>
+  <rect x="1" y="1" width="998" height="362" rx="16" fill="url(#bg)" stroke="#223044" stroke-width="2"/>
+  <text x="40" y="48" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.8" fill="#3fb9a5">EMBEDDED AND SYSTEMS SOFTWARE</text>
+  <text x="40" y="192" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.8" fill="#3fb9a5">HARDWARE AND AUTOMATION</text>
+  <text x="40" y="286" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.8" fill="#3fb9a5">ALSO BUILT WITH</text>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.30s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.5s" begin="0.30s" fill="freeze"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.5s" begin="1.5s" repeatCount="indefinite"/>
+      <rect x="40" y="64" width="129" height="38" rx="19" fill="#131c28" stroke="#2a3a50" stroke-width="1.5"/>
+      <text x="104.5" y="89" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#c9d1d9">Embedded C</text></g></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.37s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.5s" begin="0.37s" fill="freeze"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.5s" begin="2.2s" repeatCount="indefinite"/>
+      <rect x="179" y="64" width="69" height="38" rx="19" fill="#131c28" stroke="#2a3a50" stroke-width="1.5"/>
+      <text x="213.5" y="89" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#c9d1d9">C++</text></g></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.44s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.5s" begin="0.44s" fill="freeze"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.5s" begin="2.9s" repeatCount="indefinite"/>
+      <rect x="258" y="64" width="74" height="38" rx="19" fill="#131c28" stroke="#2a3a50" stroke-width="1.5"/>
+      <text x="295.0" y="89" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#c9d1d9">Linux</text></g></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.51s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.5s" begin="0.51s" fill="freeze"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.5s" begin="3.6s" repeatCount="indefinite"/>
+      <rect x="342" y="64" width="139" height="38" rx="19" fill="#131c28" stroke="#2a3a50" stroke-width="1.5"/>
+      <text x="411.5" y="89" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#c9d1d9">ARM Cortex-M</text></g></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.58s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.5s" begin="0.58s" fill="freeze"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.5s" begin="4.3s" repeatCount="indefinite"/>
+      <rect x="491" y="64" width="116" height="38" rx="19" fill="#131c28" stroke="#2a3a50" stroke-width="1.5"/>
+      <text x="549.0" y="89" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#c9d1d9">Bare-metal</text></g></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.65s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.5s" begin="0.65s" fill="freeze"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.5s" begin="1.5s" repeatCount="indefinite"/>
+      <rect x="617" y="64" width="73" height="38" rx="19" fill="#131c28" stroke="#2a3a50" stroke-width="1.5"/>
+      <text x="653.5" y="89" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#c9d1d9">UART</text></g></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.72s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.5s" begin="0.72s" fill="freeze"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.5s" begin="2.2s" repeatCount="indefinite"/>
+      <rect x="700" y="64" width="58" height="38" rx="19" fill="#131c28" stroke="#2a3a50" stroke-width="1.5"/>
+      <text x="729.0" y="89" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#c9d1d9">I2C</text></g></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.79s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.5s" begin="0.79s" fill="freeze"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.5s" begin="2.9s" repeatCount="indefinite"/>
+      <rect x="768" y="64" width="56" height="38" rx="19" fill="#131c28" stroke="#2a3a50" stroke-width="1.5"/>
+      <text x="796.0" y="89" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#c9d1d9">SPI</text></g></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.86s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.5s" begin="0.86s" fill="freeze"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.5s" begin="3.6s" repeatCount="indefinite"/>
+      <rect x="834" y="64" width="92" height="38" rx="19" fill="#131c28" stroke="#2a3a50" stroke-width="1.5"/>
+      <text x="880.0" y="89" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#c9d1d9">Modbus</text></g></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.93s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.5s" begin="0.93s" fill="freeze"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.5s" begin="4.3s" repeatCount="indefinite"/>
+      <rect x="40" y="114" width="67" height="38" rx="19" fill="#131c28" stroke="#2a3a50" stroke-width="1.5"/>
+      <text x="73.5" y="139" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#c9d1d9">GDB</text></g></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.00s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.5s" begin="1.00s" fill="freeze"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.5s" begin="1.5s" repeatCount="indefinite"/>
+      <rect x="117" y="114" width="95" height="38" rx="19" fill="#131c28" stroke="#2a3a50" stroke-width="1.5"/>
+      <text x="164.5" y="139" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#c9d1d9">Makefile</text></g></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.07s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.5s" begin="1.07s" fill="freeze"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.5s" begin="2.2s" repeatCount="indefinite"/>
+      <rect x="222" y="114" width="55" height="38" rx="19" fill="#131c28" stroke="#2a3a50" stroke-width="1.5"/>
+      <text x="249.5" y="139" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#c9d1d9">Git</text></g></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.14s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.5s" begin="1.14s" fill="freeze"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.5s" begin="2.9s" repeatCount="indefinite"/>
+      <rect x="40" y="208" width="61" height="38" rx="19" fill="#131c28" stroke="#2a3a50" stroke-width="1.5"/>
+      <text x="70.5" y="233" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#c9d1d9">PLC</text></g></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.21s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.5s" begin="1.21s" fill="freeze"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.5s" begin="3.6s" repeatCount="indefinite"/>
+      <rect x="111" y="208" width="85" height="38" rx="19" fill="#131c28" stroke="#2a3a50" stroke-width="1.5"/>
+      <text x="153.5" y="233" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#c9d1d9">SCADA</text></g></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.28s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.5s" begin="1.28s" fill="freeze"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.5s" begin="4.3s" repeatCount="indefinite"/>
+      <rect x="206" y="208" width="152" height="38" rx="19" fill="#131c28" stroke="#2a3a50" stroke-width="1.5"/>
+      <text x="282.0" y="233" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#c9d1d9">ABB 800xA DCS</text></g></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.35s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.5s" begin="1.35s" fill="freeze"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.5s" begin="1.5s" repeatCount="indefinite"/>
+      <rect x="40" y="302" width="85" height="38" rx="19" fill="#131c28" stroke="#2a3a50" stroke-width="1.5"/>
+      <text x="82.5" y="327" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#c9d1d9">Python</text></g></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.42s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.5s" begin="1.42s" fill="freeze"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.5s" begin="2.2s" repeatCount="indefinite"/>
+      <rect x="135" y="302" width="87" height="38" rx="19" fill="#131c28" stroke="#2a3a50" stroke-width="1.5"/>
+      <text x="178.5" y="327" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#c9d1d9">FastAPI</text></g></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.49s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.5s" begin="1.49s" fill="freeze"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.5s" begin="2.9s" repeatCount="indefinite"/>
+      <rect x="232" y="302" width="63" height="38" rx="19" fill="#131c28" stroke="#2a3a50" stroke-width="1.5"/>
+      <text x="263.5" y="327" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#c9d1d9">SQL</text></g></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.56s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.5s" begin="1.56s" fill="freeze"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="4.5s" begin="3.6s" repeatCount="indefinite"/>
+      <rect x="305" y="302" width="108" height="38" rx="19" fill="#131c28" stroke="#2a3a50" stroke-width="1.5"/>
+      <text x="359.0" y="327" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#c9d1d9">REST APIs</text></g></g>
+  
 </svg>
